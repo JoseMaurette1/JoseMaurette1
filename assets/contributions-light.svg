@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="612" height="193" viewBox="0 0 612 193" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
-<text x="34" y="16" font-size="14" font-weight="600" fill="#1f2328">3,396 contributions since May 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="629" height="193" viewBox="0 0 629 193" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="34" y="16" font-size="14" font-weight="600" fill="#1f2328">3,401 contributions since May 2026</text>
 <text x="0" y="71" font-size="10" fill="#57606a">Mon</text>
 <text x="0" y="105" font-size="10" fill="#57606a">Wed</text>
 <text x="0" y="139" font-size="10" fill="#57606a">Fri</text>
@@ -243,12 +243,13 @@
 <rect x="595" y="95" width="13" height="13" rx="3" fill="#40c463"><title>60 contributions on Dec 16, 2026</title></rect>
 <rect x="595" y="112" width="13" height="13" rx="3" fill="#40c463"><title>46 contributions on Dec 17, 2026</title></rect>
 <rect x="595" y="129" width="13" height="13" rx="3" fill="#216e39"><title>130 contributions on Dec 18, 2026</title></rect>
-<rect x="595" y="146" width="13" height="13" rx="3" fill="#ebedf0"><title>0 contributions on Dec 19, 2026</title></rect>
-<text x="472" y="183" font-size="10" fill="#57606a">Less</text>
-<rect x="502" y="173" width="13" height="13" rx="3" fill="#ebedf0"/>
-<rect x="518" y="173" width="13" height="13" rx="3" fill="#9be9a8"/>
-<rect x="534" y="173" width="13" height="13" rx="3" fill="#40c463"/>
-<rect x="550" y="173" width="13" height="13" rx="3" fill="#30a14e"/>
-<rect x="566" y="173" width="13" height="13" rx="3" fill="#216e39"/>
-<text x="584" y="183" font-size="10" fill="#57606a">More</text>
+<rect x="595" y="146" width="13" height="13" rx="3" fill="#9be9a8"><title>5 contributions on Dec 19, 2026</title></rect>
+<rect x="612" y="44" width="13" height="13" rx="3" fill="#ebedf0"><title>0 contributions on Dec 20, 2026</title></rect>
+<text x="489" y="183" font-size="10" fill="#57606a">Less</text>
+<rect x="519" y="173" width="13" height="13" rx="3" fill="#ebedf0"/>
+<rect x="535" y="173" width="13" height="13" rx="3" fill="#9be9a8"/>
+<rect x="551" y="173" width="13" height="13" rx="3" fill="#40c463"/>
+<rect x="567" y="173" width="13" height="13" rx="3" fill="#30a14e"/>
+<rect x="583" y="173" width="13" height="13" rx="3" fill="#216e39"/>
+<text x="601" y="183" font-size="10" fill="#57606a">More</text>
 </svg>
